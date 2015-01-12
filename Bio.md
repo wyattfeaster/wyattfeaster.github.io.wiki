@@ -3,8 +3,8 @@ My Bio
 # Wyatt Feaster
 
 ## Contact
-*Email
-*Phone
+* Email
+* Phone
 
 ## 23, VCD, I am interested in design.
 
