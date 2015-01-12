@@ -2,6 +2,10 @@ My Bio
 
 # Wyatt Feaster
 
+## Contact
+*Email
+*Phone
+
 ## 23, VCD, I am interested in design.
 
 ### Education 
